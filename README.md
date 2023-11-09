@@ -19,4 +19,4 @@ for feature information
 [Meadow F7]: https://developer.wildernesslabs.co/Meadow/Meadow_Basics/Hardware/
 [Waveshare E-Ink Display]: https://www.waveshare.com/2.9inch-e-Paper-Module.htm
 [wunderground]: https://www.wunderground.com/weather/api
-[vision statement]: /docs/VISION.md
+[vision statement]: /docs/01_VISION.md
