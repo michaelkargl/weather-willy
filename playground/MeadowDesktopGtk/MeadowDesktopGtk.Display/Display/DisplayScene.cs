@@ -1,6 +1,5 @@
 using System.Drawing;
 using System.IO;
-using System.Reflection;
 using Meadow.Foundation.Graphics;
 using Meadow.Logging;
 using MeadowDesktopGtk.Display.Configuration;

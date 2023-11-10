@@ -27,7 +27,7 @@
     
     <ItemGroup>
         <!-- MinIoc is a submodule that also includes MSTests that we need to ignore. -->
-        <EmbeddedResource Remove="ioc\MinIoC\Tests\**" />
+        <EmbeddedResource Remove="Ioc\MinIoC\Tests\**" />
         <Compile Remove="Ioc\MinIoC\Tests\**" />
         <None Remove="Ioc\MinIoC\Tests\**" />
     </ItemGroup>
