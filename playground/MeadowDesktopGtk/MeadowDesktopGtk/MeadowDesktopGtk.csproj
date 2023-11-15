@@ -1,0 +1,39 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>net7.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+        <LangVersion>11</LangVersion>
+        <OutputType>Exe</OutputType>
+    </PropertyGroup>
+
+    <ItemGroup>
+      <PackageReference Include="Meadow.Foundation.Displays.Gtk" Version="1.4.0.3" />
+      <PackageReference Include="Meadow.Linux" Version="1.4.0.3" />
+      <PackageReference Include="Meadow.Units" Version="1.4.0.7-beta" />
+      <PackageReference Include="Microsoft.Extensions.Configuration.Binder" Version="7.0.4" />
+      <PackageReference Include="Microsoft.Extensions.Configuration.Json" Version="7.0.0" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <None Update="resources\background.bmp">
+        <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+      </None>
+      <None Update="app.config.json">
+        <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+      </None>
+    </ItemGroup>
+    
+    <ItemGroup>
+        <!-- MinIoc is a submodule that also includes MSTests that we need to ignore. -->
+        <EmbeddedResource Remove="ioc\MinIoC\Tests\**" />
+        <Compile Remove="Ioc\MinIoC\Tests\**" />
+        <None Remove="Ioc\MinIoC\Tests\**" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <ProjectReference Include="..\MeadowDesktopGtk.Display\MeadowDesktopGtk.Display.csproj" />
+    </ItemGroup>
+
+</Project>
