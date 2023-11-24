@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WundergroundApi.Api", "WundergroundApi.Api\WundergroundApi.Api.csproj", "{A6D63BE8-D3F5-4E7B-BC5C-A8FC352019EF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WundergroundApi.Tests.Unit", "WundergroundApi.Tests.Unit\WundergroundApi.Tests.Unit.csproj", "{CF9F9240-F003-4389-880B-C958E97E9C09}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WundergroundApi.Sample", "WundergroundApi.Sample\WundergroundApi.Sample.csproj", "{A267DE3C-F341-427A-88C7-86BD72662377}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A6D63BE8-D3F5-4E7B-BC5C-A8FC352019EF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A6D63BE8-D3F5-4E7B-BC5C-A8FC352019EF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A6D63BE8-D3F5-4E7B-BC5C-A8FC352019EF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A6D63BE8-D3F5-4E7B-BC5C-A8FC352019EF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CF9F9240-F003-4389-880B-C958E97E9C09}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CF9F9240-F003-4389-880B-C958E97E9C09}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CF9F9240-F003-4389-880B-C958E97E9C09}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CF9F9240-F003-4389-880B-C958E97E9C09}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A267DE3C-F341-427A-88C7-86BD72662377}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A267DE3C-F341-427A-88C7-86BD72662377}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A267DE3C-F341-427A-88C7-86BD72662377}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A267DE3C-F341-427A-88C7-86BD72662377}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
