@@ -19,6 +19,12 @@ Demonstrates how to simulate an onboard  graphics display using Meadow Linux.
 ## How to run
 
 ```pwsh
+# Setup missing dependencies once
+git submodule init
+git submodule update
+```
+
+```pwsh
 dotnet run --project ./MeadowDesktopGtk --configuration Release
 ```
 

@@ -2,9 +2,18 @@
 
 A simple weather station UI with personality
 
+## Stories
+
+- As a **user**, I want to be able to read a selected set of **information off the display**
+- As a **user**, I want to see **weather willy change** attire depending on the weather
+- As a **user**, I want to be **instructed** on how to setup my device
+- As a **user**, I want to see both **indoor and outdoor** temperatures when looking at the display
+- As a **user**, I want to be able to **configure** the application using a simple web interface
+
 ## Description
 
 > This is a work in progress!
+
 
 ## Roadmap
 

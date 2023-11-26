@@ -4,7 +4,6 @@ using Meadow.Logging;
 using Meadow.Pinouts;
 using MeadowDesktopGtk.Display.Display;
 using MeadowDesktopGtk.Ioc.Extensions;
-using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 
 namespace MeadowDesktopGtk;
