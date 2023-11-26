@@ -1,8 +1,12 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MeadowDesktopGtk", "MeadowDesktopGtk\MeadowDesktopGtk.csproj", "{563A5B3C-502A-4C73-9F63-D50B74F398A7}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MeadowDesktopGtk.Native", "MeadowDesktopGtk.Native\MeadowDesktopGtk.Native.csproj", "{563A5B3C-502A-4C73-9F63-D50B74F398A7}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MeadowDesktopGtk.Display", "MeadowDesktopGtk.Display\MeadowDesktopGtk.Display.csproj", "{3F32B413-D8B8-4E4E-B2FB-1922D4705FCA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MeadowDesktopGtk.F7MicroV1", "MeadowDesktopGtk.F7MicroV1\MeadowDesktopGtk.F7MicroV1.csproj", "{2397C2D9-2450-4D5E-8F3F-3540F8FC5D1F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MeadowDesktopGtk.Common", "MeadowDesktopGtk.Common\MeadowDesktopGtk.Common.csproj", "{86E3189C-A101-4211-9585-40495930F3EA}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -18,5 +22,13 @@ Global
 		{3F32B413-D8B8-4E4E-B2FB-1922D4705FCA}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{3F32B413-D8B8-4E4E-B2FB-1922D4705FCA}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{3F32B413-D8B8-4E4E-B2FB-1922D4705FCA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2397C2D9-2450-4D5E-8F3F-3540F8FC5D1F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2397C2D9-2450-4D5E-8F3F-3540F8FC5D1F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2397C2D9-2450-4D5E-8F3F-3540F8FC5D1F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2397C2D9-2450-4D5E-8F3F-3540F8FC5D1F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{86E3189C-A101-4211-9585-40495930F3EA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{86E3189C-A101-4211-9585-40495930F3EA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{86E3189C-A101-4211-9585-40495930F3EA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{86E3189C-A101-4211-9585-40495930F3EA}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal
