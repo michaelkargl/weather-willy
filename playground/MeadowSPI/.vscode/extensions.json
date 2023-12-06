@@ -1,0 +1,10 @@
+{
+    "recommendations": [
+        "ms-dotnettools.csdevkit",
+        "eamodio.gitlens",
+        "gitlab.gitlab-workflow",
+        "wildernesslabs.meadow",
+        "ms-vscode.vscode-serial-monitor",
+        "danielvarentsoff.vscode-dashboard-window-colors"
+    ]
+}
