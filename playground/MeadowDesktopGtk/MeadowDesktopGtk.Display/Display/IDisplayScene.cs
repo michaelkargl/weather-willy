@@ -1,7 +1,6 @@
-﻿namespace MeadowDesktopGtk.Display.Display
+﻿namespace MeadowDesktopGtk.Display.Display;
+
+public interface IDisplayScene
 {
-    public interface IDisplayScene
-    {
-        public void Render();
-    }
+    public void Render();
 }

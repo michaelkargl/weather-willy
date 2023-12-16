@@ -1,3 +1,0 @@
-[submodule "playground/MeadowDesktopGtk/MeadowDesktopGtk/Ioc/MinIoC"]
-	path = playground/MeadowDesktopGtk/MeadowDesktopGtk/Ioc/MinIoC
-	url = https://github.com/microsoft/MinIoC.git

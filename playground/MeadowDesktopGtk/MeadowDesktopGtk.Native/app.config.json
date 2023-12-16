@@ -1,0 +1,19 @@
+{
+  "Logging": {
+    "LogLevel": {
+      "Default": "Trace"
+    },
+    "ShowTicks": true
+  },
+  "Display": {
+    "Width": 122,
+    "Height": 250,
+    "FullRefreshIntervalSeconds": 0,
+    "MinSafeRenderIntervalSeconds": 1,
+    "SupportsColor" : true
+  },
+  "Scene": {
+    "BackgroundImagePath": "bitmap.bmp",
+    "DebugMode": false
+  }
+}
