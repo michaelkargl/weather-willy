@@ -1,0 +1,5 @@
+{
+    "board": "arduino:avr:leonardoeth",
+    "port": "/dev/ttyACM0",
+    "sketch": "ArduinoAdafruitEPD.ino"
+}
