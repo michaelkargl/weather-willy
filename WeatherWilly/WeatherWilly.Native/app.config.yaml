@@ -1,0 +1,31 @@
+# Uncomment additional options as needed.
+# To learn more about these config options, including custom application configuration settings, check out the Application Settings Configuration documentation.
+# http://developer.wildernesslabs.co/Meadow/Meadow.OS/Configuration/Application_Settings_Configuration/
+
+Lifecycle:
+  # Control whether Meadow will restart when an unhandled app exception occurs. Combine with Lifecycle > AppFailureRestartDelaySeconds to control restart timing.
+  RestartOnAppFailure: false
+  # # When app set to restart automatically on app failure,
+  #AppFailureRestartDelaySeconds: 15
+
+# # Adjust the level of logging detail.
+Logging:
+  LogLevel:
+    Default: Trace
+  ShowTicks: true
+
+WeatherApi:
+  UpdateIntervalSeconds: 20
+  ApiKey: "<api-key>"
+  WeatherStationId: "ISPITA18"
+
+Display:
+  Width: 122
+  Height: 250
+  FullRefreshIntervalSeconds: 0.1
+  MinSafeRenderIntervalSeconds: 0.1
+  SupportsColor: true
+
+Scene:
+  BackgroundImagePath: "bitmap.bmp"
+  DebugMode: false
