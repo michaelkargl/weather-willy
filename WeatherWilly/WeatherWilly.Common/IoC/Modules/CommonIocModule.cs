@@ -10,10 +10,8 @@ public class CommonIocModule : IIocModule
 {
     public IIocModule Register(IServiceCollection serviceCollection)
     {
-        serviceCollection
+        this.RegisterSettings(serviceCollection)
             .AddSingleton<Logger>(_ => Resolver.Log)
-            .RegisterSettings<IDisplayReadSettings, DisplaySettings>()
-            .RegisterSettings<ISceneReadSettings, SceneSettings>()
             .AddSingleton<IMeadowDevice>(_ => Resolver.Device)
             .AddTransient<IDelayService, DelayService>()
             .AddSingleton<IHttpClientFactory>(_ => new HttpClientFactory(client =>
@@ -24,4 +22,9 @@ public class CommonIocModule : IIocModule
             }));
         return this;
     }
+
+    private IServiceCollection RegisterSettings(IServiceCollection serviceCollection) => serviceCollection
+        .RegisterSettings<IDisplayReadSettings, DisplaySettings>()
+        .RegisterSettings<ISceneReadSettings, SceneSettings>();
+
 }

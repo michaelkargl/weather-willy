@@ -1,9 +1,9 @@
 ﻿using System.Text.Json;
-using WundergroundApi.Api.Extensions;
 using WeatherWilly.Common.Weather.Models;
 using WeatherWilly.Common.Configuration;
 using Meadow.Logging;
 using WeatherWilly.Common.Service;
+using WeatherWilly.Common.Extensions;
 
 namespace WeatherWilly.Common.Weather;
 

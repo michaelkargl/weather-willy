@@ -1,12 +1,13 @@
-namespace WundergroundApi.Api.Extensions;
-
-public static class ObjectExtensions
+namespace WeatherWilly.Common.Extensions
 {
-    public static void ThrowIfNull(this object? @object, string objName)
+    public static class ObjectExtensions
     {
-        if (@object == null)
+        public static void ThrowIfNull(this object? @object, string objName)
         {
-            throw new ArgumentNullException(objName);
+            if (@object == null)
+            {
+                throw new ArgumentNullException(objName);
+            }
         }
     }
 }

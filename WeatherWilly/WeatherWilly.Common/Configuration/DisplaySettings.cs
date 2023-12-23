@@ -32,4 +32,6 @@ public class DisplaySettings : ConfigurableObject, IDisplayReadSettings
     public string PinDisplaySramChipSelect => GetConfiguredString(nameof(PinDisplaySramChipSelect), string.Empty);
 
     public TimeSpan MinSafeRenderInterval => TimeSpan.FromSeconds(this.MinSafeRenderIntervalSeconds);
+
+    public TimeSpan FullRefreshInterval => TimeSpan.FromSeconds(this.FullRefreshIntervalSeconds);
 }

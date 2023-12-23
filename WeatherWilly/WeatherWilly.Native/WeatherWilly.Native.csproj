@@ -9,6 +9,7 @@
 
   <ItemGroup>
     <PackageReference Include="Meadow.Linux" Version="1.6.0" />
+    <PackageReference Include="Meadow.Foundation.Displays.Gtk" Version="1.6.0" />
   </ItemGroup>
 
   <ItemGroup>

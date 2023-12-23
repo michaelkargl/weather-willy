@@ -31,7 +31,6 @@ internal static class MeadowAppIocExtensions
         container.Log("Registering SPI...");
         container.Register<ISpiBus>(serviceProvider =>
         {
-            //var device = serviceProvider.GetRequiredService<IMeadowDevice>();
             var config = serviceProvider.GetRequiredService<IOptions<DisplaySettings>>().Value;
 
             container.Log($"""

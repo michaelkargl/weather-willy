@@ -15,8 +15,8 @@ Logging:
   ShowTicks: true
 
 WeatherApi:
-  UpdateIntervalSeconds: 20
-  ApiKey: "<api-key>"
+  UpdateIntervalSeconds: 1
+  ApiKey: <api-key>
   WeatherStationId: "ISPITA18"
 
 Display:
@@ -27,5 +27,5 @@ Display:
   SupportsColor: true
 
 Scene:
-  BackgroundImagePath: "bitmap.bmp"
+  BackgroundImagePath: willy.bmp
   DebugMode: false

@@ -12,19 +12,29 @@ Lifecycle:
 Logging:
   LogLevel:
     Default: Trace
+  ShowTicks: true
 
 WeatherApi:
-  UpdateIntervalSeconds: 1
-  ApiKey: "<api-key>"
-  WeatherStationId: "<station-id>"
+  UpdateIntervalSeconds: 15
+  ApiKey: <api-key>
+  WeatherStationId: ISPITA18
 
 Display:
   Width: 122
   Height: 250
-  FullRefreshIntervalSeconds: 0.1
-  MinSafeRenderIntervalSeconds: 0.1
-  SupportsColor: true
+  FullRefreshIntervalSeconds: 15.0
+  MinSafeRenderIntervalSeconds: 180.0
+  SupportsColor: false
+  SpiFrequencyHz: 375000
+  PinSpiClock: SCK
+  PinSpiMiso: CIPO
+  PinSpiMosi: COPI
+  PinSpiChipSelect: D00
+  PinDataCommand: D01
+  PinReset: D03
+  PinBusy: D04
+  PinDisplaySramChipSelect: D02
 
 Scene:
-  BackgroundImagePath: "bitmap.bmp"
+  BackgroundImagePath: willy.bmp
   DebugMode: false

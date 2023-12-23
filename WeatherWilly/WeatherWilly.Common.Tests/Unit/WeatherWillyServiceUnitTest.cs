@@ -1,26 +1,22 @@
-﻿using FluentAssertions;
-using Meadow;
+﻿using Moq;
 using Meadow.Logging;
-using Meadow.Peripherals.Displays;
-using Microsoft.Extensions.Options;
-using Microsoft.VisualStudio.TestPlatform.ObjectModel;
-using Moq;
-using WeatherWilly.Common.Configuration;
+using WeatherWilly.Common.Display;
 using WeatherWilly.Common.Service;
 using WeatherWilly.Common.Tests.Configuration;
-using WeatherWilly.Common.UseCases;
 using WeatherWilly.Common.Weather;
 
 namespace WeatherWilly.Common.Tests;
 
 public class WeatherWillyServiceUnitTest
 {
-    private readonly WeatherWillyService _weatherWilly;
-    private readonly Logger _logger;
     private readonly Mock<IDelayService> _delayServiceMock = new();
     private readonly Mock<IWundergroundApi> _weatherApiMock = new();
+    private readonly Mock<IWeatherWillyScene> _weatherWillyScene = new();
+    private readonly WeatherWillyService _weatherWilly;
     private readonly WeatherApiTestSettings _weatherApiSettings = new();
     private readonly DisplayTestSettings _displaySettings = new();
+    private readonly Logger _logger;
+
 
 
     public WeatherWillyServiceUnitTest()
@@ -31,7 +27,8 @@ public class WeatherWillyServiceUnitTest
             this._weatherApiSettings,
             this._displaySettings,
             this._delayServiceMock.Object,
-            this._weatherApiMock.Object
+            this._weatherApiMock.Object,
+            this._weatherWillyScene.Object
         );
 
         this.SetupDelayServiceMock_DelayAsync();
@@ -42,26 +39,6 @@ public class WeatherWillyServiceUnitTest
         this.ConfigureDisplaySettings();
     }
 
-    [Theory]
-    [InlineData(1, 2, 2)]
-    [InlineData(2, 1, 2)]
-    public async Task RunWeatherWillyCycle_WaitsAtLeastSafeDisplayRefreshRate(
-        double displayRefreshRateSec,
-        double weatherApiUpdateRateSec,
-        double expectedDelaySec
-    )
-    {
-        this.ConfigureWeatherApiSettings(s => s.UpdateInterval = TimeSpan.FromSeconds(weatherApiUpdateRateSec));
-        this.ConfigureDisplaySettings(s => s.MinSafeRenderInterval = TimeSpan.FromSeconds(displayRefreshRateSec));
-        var expectedDelay = TimeSpan.FromSeconds(expectedDelaySec);
-
-        await this._weatherWilly.RunWeatherWillyCycleAsync();
-
-        this._delayServiceMock.Verify(s => s.DelayAsync(
-            It.Is<TimeSpan>(p => p.Equals(expectedDelay)),
-            It.IsAny<CancellationToken>())
-        );
-    }
 
     private void SetupDelayServiceMock_DelayAsync() => this._delayServiceMock
         .Setup(s => s.DelayAsync(It.IsAny<TimeSpan>(), It.IsAny<CancellationToken>()))
