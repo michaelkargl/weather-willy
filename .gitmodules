@@ -1,0 +1,3 @@
+[submodule "kicad-schematics/Meadow_EDA_Parts"]
+	path = kicad-schematics/Meadow_EDA_Parts
+	url = https://github.com/WildernessLabs/Meadow_EDA_Parts.git

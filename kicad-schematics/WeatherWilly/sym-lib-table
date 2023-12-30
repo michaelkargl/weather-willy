@@ -1,0 +1,4 @@
+(sym_lib_table
+  (lib (name KICAD_Meadow_EDA)(type Legacy)(uri ${KIPRJMOD}/../Meadow_EDA_Parts/KiCad/KICAD_Meadow_EDA.lib)(options "")(descr ""))
+  (lib (name Displays)(type Legacy)(uri ${KIPRJMOD}/Libraries/Displays.lib)(options "")(descr ""))
+)
