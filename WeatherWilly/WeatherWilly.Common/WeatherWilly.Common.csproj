@@ -9,10 +9,16 @@
 
   <ItemGroup>
     <PackageReference Include="Meadow" Version="1.6.0" />
+    <PackageReference Include="Meadow.Foundation.Graphics.MicroLayout" Version="1.6.0" />
     <PackageReference Include="Meadow.Logging" Version="1.6.0" />
-    <PackageReference Include="MediatR" Version="12.2.0" />
     <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="8.0.0" />
     <PackageReference Include="Microsoft.Extensions.Options" Version="8.0.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+	  <EmbeddedResource Include="willy.bmp">
+        <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </EmbeddedResource>
   </ItemGroup>
 
   <ItemGroup>

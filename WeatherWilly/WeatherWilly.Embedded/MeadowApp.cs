@@ -11,34 +11,35 @@ using System.Threading;
 using System.Threading.Tasks;
 using WeatherWilly.Common.IoC.Modules;
 using WeatherWilly.Common.Service;
-using WeatherWilly.Common.UseCases;
 using WeatherWilly.Common.Weather;
+using WeatherWilly.Embedded.Ioc.Modules;
+using WeatherWilly.Native.IoC.Modules;
 
 namespace MeadowApp
 {
     public class MeadowApp : App<F7FeatherV1>
     {
         private IWeatherWillyService _weatherWilly;
-        RgbPwmLed _onboardLed;
         private IServiceProvider _serviceProvider;
         private IDelayService _delayService;
-        private IWundergroundApi _weatherService;
         private Logger _logger;
 
         public override async Task Initialize()
         {
             this._serviceProvider = new RootIocModule().Register(
                 new CommonIocModule(),
+                new EmbeddedCommonIocModule(Device),
+                new CommonDisplayIocModule(),
+                new EmbeddedDisplayIocModule(),
                 new WeatherWillyIocModule()
             ).Finalize();
 
             Resolver.Log.Info("Initialize...");
             this._weatherWilly = this._serviceProvider.GetRequiredService<IWeatherWillyService>();
             this._delayService = this._serviceProvider.GetRequiredService<IDelayService>();
-            this._weatherService = this._serviceProvider.GetRequiredService<IWundergroundApi>();
             this._logger = Resolver.Log;
 
-            await AwaitNetworakConnectionAsync(Device, TimeSpan.FromSeconds(60));
+            //await AwaitNetworakConnectionAsync(Device, TimeSpan.FromSeconds(60));
 
             await base.Initialize();
         }
@@ -59,10 +60,10 @@ namespace MeadowApp
         {
             this._logger.Info("Run...");
 
-            for (int i = 0; i < 30; i++)
-            {
-                await _weatherWilly.RunWeatherWillyCycleAsync();
-            }
+            // for (int i = 0; i < 30; i++)
+            // {
+            await _weatherWilly.RunWeatherWillyCycleAsync();
+            // }
 
             //await this._weatherService.GetPersonalWeatherStationCurrentObservationAsync();
             // await CycleColors(TimeSpan.FromMilliseconds(1000));

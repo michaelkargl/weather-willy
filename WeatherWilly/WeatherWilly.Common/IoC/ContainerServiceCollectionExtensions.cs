@@ -1,6 +1,7 @@
 using WeatherWilly.Common.IoC.MinIoC;
 using Microsoft.Extensions.DependencyInjection;
 using static WeatherWilly.Common.IoC.MinIoC.Container;
+using WeatherWilly.Common.Extensions;
 
 namespace WeatherWilly.Common.IoC;
 
