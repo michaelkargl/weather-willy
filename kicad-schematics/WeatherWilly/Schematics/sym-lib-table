@@ -1,0 +1,3 @@
+(sym_lib_table
+  (lib (name Adafruit-2.13in-Tri-Color-eInk-Display-rescue)(type Legacy)(uri "${KIPRJMOD}/Adafruit 2.13in Tri-Color eInk Display-rescue.lib")(options "")(descr ""))
+)

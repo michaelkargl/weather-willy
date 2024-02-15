@@ -1,0 +1,4 @@
+(fp_lib_table
+  (lib (name KICAD_Meadow_EDA)(type KiCad)(uri /home/kami/workspace/embedded-space/weather-willy/kicad-schematics/Meadow_EDA_Parts/KiCad/KICAD_Meadow_EDA.pretty)(options "")(descr ""))
+  (lib (name Displays)(type KiCad)(uri ${KIPRJMOD}/Libraries/Displays.pretty)(options "")(descr ""))
+)
